@@ -2,11 +2,11 @@
 
 **[[Getting Started|Getting-Started]]**
 
-**[[Documentation|Documentation]]**
-* [[The Settings|The-Settings]]
-* [[Add Factorio|Add-Factorio]]
-* [[Add Mods|Add-Mods]]
-* [[Update Mods|Update-Mods]]
-* [[Create Modpacks|Create-Modpacks]]
-* [[Share Modpacks|Share-Modpacks]]
-* [[Create Links|Create-Links]]
+**[[Documentation|Documentation]]**  
+&nbsp;&nbsp;&nbsp;&nbsp;[[The Settings|The-Settings]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Add Factorio|Add-Factorio]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Add Mods|Add-Mods]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Update Mods|Update-Mods]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Create Modpacks|Create-Modpacks]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Share Modpacks|Share-Modpacks]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Create Links|Create-Links]]  
