@@ -6,6 +6,8 @@
 
 ***
 
+Here you can find information about all the available settings in ModMyFactory.
+
 ###Manager Mode###
 ***
 ![](http://i.imgur.com/bc1uMC3.png)  
