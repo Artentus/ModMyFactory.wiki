@@ -4,7 +4,7 @@
 The manager mode determines how ModMyFactory will manage your mods. Currently there are two different modes:
 * **Per Factorio version**  
 In this mode ModMyFactory will create a mod list for each subversion of Factorio. Note that all revisions of a subversion still share a mod list (e.g. 0.12.35 and 0.13.20 have a different list, 0.14.16 and 0.14.17 share a list).  
-This means you can have multiple versions of a mod installed at the same time (e.g. RSO 2.0.16 for Factorio 0.13 and RSO 2.2.6 for Factorio 0.14). You can not have multiple versions of the same mod for the same version of Factorio installed, however (e.g. you can not have RSO 2.2.5 and RSO 2.2.6 installed at the same time). When [[updating the mods|Update-Mods]] ModMyFactory will only update to the lates version available for the same version of Factorio.  
+This means you can have multiple versions of a mod installed at the same time (e.g. RSO 2.0.16 for Factorio 0.13 and RSO 2.2.6 for Factorio 0.14). You can not have multiple versions of the same mod for the same version of Factorio installed, however (e.g. you can not have RSO 2.2.5 and RSO 2.2.6 installed at the same time). When [[updating the mods|Update-Mods]] ModMyFactory will only update to the latest version available for the same version of Factorio.  
 If you want to have multiple versions of Factorio installed concurrently or you want to use an outdated version of Factorio, this mode is best suited for you.
 * **Global**  
 In this mode ModMyFactory will only create one mod list. This list is used for all installed versions of Factorio.  
@@ -14,12 +14,39 @@ If you are only ever playing the latest version of Factorio, this mode is best s
 ###Factorio Location###
 ***
 ![](http://i.imgur.com/Pu2q9yu.png)  
-The Factorio location determines where ModMyFactory will place all versions of Factorio [[added in the version manager|Add-Factorio]], excluding the Steam version.
+The Factorio location determines where ModMyFactory will place all versions of Factorio [[added in the version manager|Add-Factorio]], excluding the Steam version.  
+Currently there are three different options to choose from:
+* **AppData**  
+ModMyFactory will store Factorio in `%AppData%\ModMyFactory\Factorio`.
+* **Application directory**  
+ModMyFactory will store Factorio in a folder named `Factorio` next to its executable.  
+Note that changing the applications working directory will affect this.
+* **Select**  
+ModMyFactory will store Factorio in a folder chosen by the user.  
+Do _not_ point this folder to an existing folder containing Factorio. It is recommended to point this to a new empty folder.
 
 ###Mod Location###
 ***
 ![](http://i.imgur.com/9oqqm8K.png)  
+The mod location determines where ModMyFactory will place all mods (see [[adding mods|Add-Mods]]).  
+Currently there are three different options to choose from:
+* **AppData**  
+ModMyFactory will store mods in `%AppData%\ModMyFactory\mods`.
+* **Application directory**  
+ModMyFactory will store mods in a folder named `mods` next to its executable.  
+Note that changing the applications working directory will affect this.
+* **Select**  
+ModMyFactory will store mods in a folder chosen by the user.  
+Do _not_ point this folder to an existing mod folder of Factorio. It is recommended to point this to a new empty folder.
 
 ###Login Credentials###
 ***
 ![](http://i.imgur.com/XXRRnrN.png)  
+ModMyFactory can store your login credentials so you don't have to reenter them every time.  
+To store them you have to check `Remember my login credentials`, enter your credentials and press `OK`. Alternatively you can also do this when ModMyFactory asks you to enter your credentials.  
+If you uncheck this option and already have credentials stored, ModMyFactory will delete them from your hard drive.
+
+Note that if you have credentials stored and reenter the settings window, your password will not be shown. This is because of security reasons.  
+You _don't_ have to reenter your password on exit, just leave the box empty.
+
+ModMyFactory uses the [Windows Data Protection API](https://msdn.microsoft.com/en-us/library/ms995355.aspx) to securely store your credentials on hard drive. By design this encryption can never be 100% secure, so don't give out your Windows login and keep your computer clean of maleware.
