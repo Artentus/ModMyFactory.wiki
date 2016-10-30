@@ -1,3 +1,11 @@
+**The Settings**  
+&nbsp;&nbsp;&nbsp;&nbsp;[Manager Mode](#manager-mode)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Factorio Location](#factorio-location)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Mod Location](#mod-location)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Login Credentials](#login-credentials)  
+
+***
+
 ###Manager Mode###
 ***
 ![](http://i.imgur.com/bc1uMC3.png)  
