@@ -30,7 +30,6 @@ Currently there are three different options to choose from:
 ModMyFactory will store Factorio in `%AppData%\ModMyFactory\Factorio`.
 * **Application directory**  
 ModMyFactory will store Factorio in a folder named `Factorio` next to its executable.  
-Note that changing the applications working directory will affect this.
 * **Select**  
 ModMyFactory will store Factorio in a folder chosen by the user.  
 Do _not_ point this folder to an existing folder containing Factorio. It is recommended to point this to a new empty folder.
@@ -44,7 +43,6 @@ Currently there are three different options to choose from:
 ModMyFactory will store mods in `%AppData%\ModMyFactory\mods`.
 * **Application directory**  
 ModMyFactory will store mods in a folder named `mods` next to its executable.  
-Note that changing the applications working directory will affect this.
 * **Select**  
 ModMyFactory will store mods in a folder chosen by the user.  
 Do _not_ point this folder to an existing mod folder of Factorio. It is recommended to point this to a new empty folder.
