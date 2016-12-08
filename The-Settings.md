@@ -6,7 +6,8 @@
 
 ***
 
-Here you can find information about all the available settings in ModMyFactory.
+Here you can find information about all the available settings in ModMyFactory.  
+To open the settings click the ![](https://i.imgur.com/pf0FaLT.png) icon in the toolbar, select `Edit -> Settings` in the menu or press `F12`.
 
 ###Manager Mode###
 ***
