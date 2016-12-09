@@ -49,3 +49,12 @@ You can read more about the settings [[here|The-Settings]].
 
 ###4. Add Factorio###
 ***
+
+To add Factorio to ModMyFactory open the version manager by clicking on the ![](http://i.imgur.com/YC52wp9.png) icon in the toolbar, selecting `Edit -> Version manager` in the menu or pressing `F6`.
+
+To add a fresh Factorio installation either download one directly through ModMyFactory or download one from [the official website](https://www.factorio.com/download). Make sure you choose the ZIP package, not the installer, and also make sure to download it for the correct platform (32 bit or 64 bit).
+
+If Factorio is already installed on your computer you can use this installation instead.
+* To add an installation that comes from the official website select the bottom most folder that contains the `bin` and `data` folders.  
+Keep in mind that adding an existing installation to ModMyFactory will move all its files. Therefore it is recommended to uninstall it afterwards through the control panel to clean up any leftovers.
+* To add a Steam installation select the `<SteamLibrary>\steamapps\common\Factorio` folder (where `<SteamLibrary>` is the path to your Steam library, usually `C:\Program Files\Steam`).
