@@ -87,6 +87,9 @@ You can also [[import modpacks|Share-Modpacks#import-modpacks]].
 ###7. Create Links###
 ***
 
+You may create links for all diffecent modpacks you use to directly start the game with them enabled.  
+To create a link click the ![](https://i.imgur.com/z9NNBh9.png) icon in the toolbar, select `File -> Create link` from the menu or press `Ctrl+L`. On the following dialog select the version of Factorio you want to start and optionally a modpack you want to start it with, then click `Create`.
+
 You can read more about creating links [[here|Create-Links]].
 
 ###8. Play!###
