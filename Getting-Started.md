@@ -3,7 +3,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;1. [Download ModMyFactory](#1-download-modmyfactory)  
 &nbsp;&nbsp;&nbsp;&nbsp;2. [Install ModMyFactory](#2-install-modmyfactory)  
 &nbsp;&nbsp;&nbsp;&nbsp;3. [Configure ModMyFactory](#3-configure-modmyfactory)  
-&nbsp;&nbsp;&nbsp;&nbsp;4. [Add Factorio](#3-add-factorio)  
+&nbsp;&nbsp;&nbsp;&nbsp;4. [Add Factorio](#4-add-factorio)  
+&nbsp;&nbsp;&nbsp;&nbsp;5. [Add Mods](#5-add-mods)  
+&nbsp;&nbsp;&nbsp;&nbsp;6. [Create Modpacks](#6-create-modpacks)  
 
 ***
 
@@ -58,3 +60,18 @@ If Factorio is already installed on your computer you can use this installation 
 * To add an installation that comes from the official website select the bottom most folder that contains the `bin` and `data` folders.  
 Keep in mind that adding an existing installation to ModMyFactory will move all its files. Therefore it is recommended to uninstall it afterwards through the control panel to clean up any leftovers.
 * To add a Steam installation select the `<SteamLibrary>\steamapps\common\Factorio` folder (where `<SteamLibrary>` is the path to your Steam library, usually `C:\Program Files\Steam`).
+
+You can read more about adding Factorio [[here|Add-Factorio]].
+
+###5. Add Mods###
+***
+
+If the Factorio installation you selected in [step 4](#4-add-factorio) contained any mods they will have been added to ModMyFactory already.
+
+To add more mods click the ![](https://i.imgur.com/7dAss03.png) icon in the toolbar or select `File -> Add mods` in the menu.  
+ModMyFactory allows you to download mods directly from the official mod portal, to add them from ZIP archives and to add extracted mods from a folder.
+
+You can read more about adding mods [[here|Add-Mods]].
+
+###6. Create Modpacks###
+***
