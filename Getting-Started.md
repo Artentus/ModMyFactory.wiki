@@ -6,6 +6,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;4. [Add Factorio](#4-add-factorio)  
 &nbsp;&nbsp;&nbsp;&nbsp;5. [Add Mods](#5-add-mods)  
 &nbsp;&nbsp;&nbsp;&nbsp;6. [Create Modpacks](#6-create-modpacks)  
+&nbsp;&nbsp;&nbsp;&nbsp;7. [Create Links](#7-create-links)  
+&nbsp;&nbsp;&nbsp;&nbsp;8. [Play!](#8-play)  
 
 ***
 
@@ -75,3 +77,20 @@ You can read more about adding mods [[here|Add-Mods]].
 
 ###6. Create Modpacks###
 ***
+
+To create a new empty modpack click the ![](https://i.imgur.com/b1EM2Yt.png) icon in the toolbar, select `File -> New modpack` in the menu or press `Ctrl+N`.  
+You can add mods _and_ other modpacks to a modpack by using drag and drop. When activating/deactivating a modpack all mods and modpacks contained in it will also be activated/deactivated.
+
+You can read more about creating modpacks [[here|Create-Modpacks]].  
+You can also [[import modpacks|Share-Modpacks#import-modpacks]].
+
+###7. Create Links###
+***
+
+You can read more about creating links [[here|Create-Links]].
+
+###8. Play!###
+***
+
+That's it, you have successfully set up ModMyFactory.  
+To play Factorio either select the modpacks you want to play with and then click ![](https://i.imgur.com/OGstsFs.png) `Start game` or just use a link you crated in [step 7](#7-create-links).
