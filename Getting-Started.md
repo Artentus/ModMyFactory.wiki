@@ -45,7 +45,7 @@ You may also want to create a link to ModMyFactory inside the start menu. This i
 ###3. Configure ModMyFactory###
 ***
 
-Access the settings by clicking the ![](https://i.imgur.com/pf0FaLT.png) icon in the toolbar, selecting `Edit -> Settings` in the menu or pressing `F12`.  
+Access the settings by selecting `Edit -> Settings` in the menu or pressing `F12`.  
 In there set your manager mode to `Per Factorio version` if you plan to use multiple installations of Factorio or to `Global` if you plan to only use one installation.  
 Also choose the location where you want Factorio and your mods to be stored. Do _not_ point this to existing Factorio installations or existing mod folders, doing this _will_ break things.
 
