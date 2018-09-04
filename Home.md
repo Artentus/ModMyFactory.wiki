@@ -15,4 +15,4 @@ If you are new to ModMyFactory I recommend reading the [[Getting Started|Getting
 
 If you have any further questions you can take a look at the full [[Documentation|Documentation]] of ModMyFactory that explains everything in detail.
 
-Should your questions not have been answered by this wiki you can always ask me directly in the [official forums thread](https://forums.factorio.com/viewtopic.php?f=137&t=33370).
+Should your questions not have been answered by this wiki you can always ask me directly in the [official forum thread](https://forums.factorio.com/viewtopic.php?f=137&t=33370).
