@@ -1,4 +1,4 @@
-**List of JSON types**  
+**List of JSON Types**  
 &nbsp;&nbsp;&nbsp;&nbsp;[ExportTemplate](#exporttemplate)  
 &nbsp;&nbsp;&nbsp;&nbsp;[ModExportTemplate](#modexporttemplate)  
 &nbsp;&nbsp;&nbsp;&nbsp;[ModpackExportTemplate](#modpackexporttemplate)  
