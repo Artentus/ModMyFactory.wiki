@@ -41,6 +41,20 @@ Specifies the targeted version of Factorio. Download the newest version of the m
 
 ### ModpackExportTemplate
 
+* **`Uid`**, Type: `Integer`  
+The ID of this modpack. The ID must be unique among all exported modpacks, but is otherwise arbitrary.
+
+* **`Name`**, Type: `String`  
+Name of the modpack.  
+The name is not required to be unique in the format specification, but MMF only allows unique names and will make sure all imported modpacks end up with unique names.
+
+* **`ModIds`**, Type: Array of `Integer`  
+All mods inside this modpack, specified by their IDs.
+
+* **`ModpackIds`**, Type: Array of `Integer`  
+All modpacks inside this modpack, specified by their IDs.  
+Topological sorting needs to be based on these references to ensure modpacks are loaded in the correct order.
+
 ### Export Mode Constants
 
 The following values are exclusive and can be extracted by applying the bitwise mask `0x0000FFFF` to the value:
@@ -65,4 +79,4 @@ Indicates that the mod file is already included and doesn't need to be downloade
 
 * **`DownloadNewer = 0x00020000`**  
 Only has meaning if `Included` is also specified and the base value is either `NewestVersion` or `FactorioVersion`.  
-Indicates that a newer version should be downloaded if available instead of using the included file. WHich version is downloaded depends on the base value.
+Indicates that a newer version should be downloaded if available instead of using the included file. Which version is downloaded depends on the base value.
