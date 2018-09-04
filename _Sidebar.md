@@ -12,5 +12,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[Create Links|Create-Links]]  
 
 **[[Technical|Technical]]**  
-&nbsp;&nbsp;&nbsp;&nbsp;[[FMP file format|FMP-file-format]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[FMP File Format|FMP-File-Format]]  
 &nbsp;&nbsp;&nbsp;&nbsp;[[List of JSON Types|List-of-JSON-Types]]  
