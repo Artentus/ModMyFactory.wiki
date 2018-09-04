@@ -10,3 +10,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[Create Modpacks|Create-Modpacks]]  
 &nbsp;&nbsp;&nbsp;&nbsp;[[Share Modpacks|Share-Modpacks]]  
 &nbsp;&nbsp;&nbsp;&nbsp;[[Create Links|Create-Links]]  
+
+**[[Technical|Technical]]**  
