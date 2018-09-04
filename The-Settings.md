@@ -9,7 +9,7 @@
 Here you can find information about all the available settings in ModMyFactory.  
 To open the settings select `Edit -> Settings` in the menu or press `F12`.
 
-###Manager Mode###
+### Manager Mode
 ***
 ![](http://i.imgur.com/bc1uMC3.png)  
 The manager mode determines how ModMyFactory will manage your mods. Currently there are two different modes:
@@ -22,7 +22,7 @@ In this mode ModMyFactory will only create one mod list. This list is used for a
 This means you can only have one version of the same mod installed at the same time. When [[updating the mods|Update-Mods]] ModMyFactory will always update to the latest version available (depending on whether you are using the latest version of Factorio this might make the mods incompatible).  
 If you are only ever playing the latest version of Factorio, this mode is best suited for you.
 
-###Factorio Location###
+### Factorio Location
 ***
 ![](http://i.imgur.com/Pu2q9yu.png)  
 The Factorio location determines where ModMyFactory will place all versions of Factorio [[added in the version manager|Add-Factorio]], excluding the Steam version.  
@@ -35,7 +35,7 @@ ModMyFactory will store Factorio in a folder named `Factorio` next to its execut
 ModMyFactory will store Factorio in a folder chosen by the user.  
 Do _not_ point this folder to an existing folder containing Factorio. It is recommended to point this to a new empty folder.
 
-###Mod Location###
+### Mod Location
 ***
 ![](http://i.imgur.com/9oqqm8K.png)  
 The mod location determines where ModMyFactory will place all mods (see [[adding mods|Add-Mods]]).  
@@ -48,7 +48,7 @@ ModMyFactory will store mods in a folder named `mods` next to its executable.
 ModMyFactory will store mods in a folder chosen by the user.  
 Do _not_ point this folder to an existing mod folder of Factorio. It is recommended to point this to a new empty folder.
 
-###Login Credentials###
+### Login Credentials
 ***
 ![](http://i.imgur.com/XXRRnrN.png)  
 ModMyFactory can store your login credentials so you don't have to reenter them every time.  
