@@ -9,7 +9,7 @@ ModMyFactory allows you to group your mods into modpacks which allow you to quic
 This section only describes how to create your own modpacks.  
 For information on how to share your modpacks see: [[Share Modpacks|Share-Modpacks]]
 
-###Create a Modpack###
+### Create a Modpack
 ***
 
 To create a new empty modpack click the ![](https://i.imgur.com/b1EM2Yt.png) icon in the toolbar, select `File -> New modpack` in the menu or press `Ctrl+N`.  
@@ -22,7 +22,7 @@ Give the new modpack a name and confirm by pressing `Enter` or by clicking on th
 You can change the name of a modpack at any time by clicking on the ![](https://i.imgur.com/8d3O6Ow.png) icon next to its name.  
 You can delete a modpack at any time by clicking ![](https://i.imgur.com/gW7CdYz.png).
 
-###Populate a Modpack###
+### Populate a Modpack
 ***
 
 A modpack can be populated with both mods _and_ other modpacks. When a modpack is activated/deactivated all mods and modpacks that it contains are also activated/deactivated.
