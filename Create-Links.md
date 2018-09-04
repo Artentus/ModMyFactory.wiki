@@ -35,7 +35,7 @@ To this link, add these command line parameters
 
 where `VERSION` is either a valid two or three part version number (e.g. `0.16`, `0.14.21`), the string `latest` to start the latest available version or the string `steam` to start the Steam version,  
 
-`NAME` is the name of an existing modpack  
+`NAME` is the name of an existing modpack (optional)  
 
 and `SAVE` is the file name of a savegame (optional).
 
