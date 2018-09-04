@@ -31,9 +31,11 @@ Start off by creating a link that points to `ModMyFactory.exe`. It is important 
 To this link, add these command line parameters
 * `--factorio-version="VERSION"`
 * `--modpack="NAME"`
+* `--savegame="SAVE"`
 
-where `VERSION` is either a valid three part version number (e.g. `0.14.21`), the string `latest` to start the latest available version or the string `steam` to start the Steam version  
-and `NAME` is the name of an existing modpack.
+where `VERSION` is either a valid two or three part version number (e.g. `0.16`, `0.14.21`), the string `latest` to start the latest available version or the string `steam` to start the Steam version  
+`NAME` is the name of an existing modpack  
+and `SAVE` is the file name of a savegame (optional).
 
 ### Remarks on updating Factorio
 ***
