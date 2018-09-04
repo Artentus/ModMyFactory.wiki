@@ -1,3 +1,7 @@
+```diff
+- DISCLAIMER: The content of this page is outdated in the upcoming 1.6 update.
+```
+
 **Share Modpacks**  
 &nbsp;&nbsp;&nbsp;&nbsp;[Export Modpacks](#export-modpacks)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Import Modpacks](#import-modpacks)  
@@ -7,7 +11,7 @@
 ModMyFactory uses the `.fmp` file format to share modpacks.  
 Files of this type will appear with a ![](https://i.imgur.com/k1bXNkl.png) icon and a description of `Factorio modpack` in Windows Explorer.
 
-###Export Modpacks###
+### Export Modpacks
 ***
 
 You can export any amount of modpacks you crated into a `.fmp` file from within ModMyFactory.  
@@ -21,7 +25,7 @@ Note that if a selected modpack contains another modpack it will automatically b
 Before exporting you also have the choice to include version information into the exported file, meaning that ModMyFactory will save the version of an exported mod together with its name.  
 If a `.fmp` file contains version information ModMyFactory will download the specific versions of the mods specified in the file on import. If the file does not contain version information ModMyFactory will use the newest available version for all specified mods.
 
-###Import Modpacks###
+### Import Modpacks
 ***
 
 To import a `.fmp` file into ModMyFactory click on the ![](https://i.imgur.com/xPDZLsl.png) icon in the toolbar, select `File -> Import modpacks` from the menu or press `Ctrl+I`.  
