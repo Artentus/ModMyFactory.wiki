@@ -3,13 +3,13 @@
 ***
 Welcome to the ModMyFactory wiki. In here you can find information about various topics on ModMyFactory.
 
-###What is ModMyFactory?###
+### What is ModMyFactory?
 ***
 ModMyFactory is a mod manager for the game [Factorio](https://www.factorio.com/).
 
 Using ModMyFactory you can easily manage different versions of the game, including the [Steam version](http://store.steampowered.com/app/427520/). You can download mods directly from the [official mod portal](https://mods.factorio.com/), create custom modpacks and share them with you friends and the community.
 
-###How to use###
+### How to use
 ***
 If you are new to ModMyFactory I recommend reading the [[Getting Started|Getting-Started]] section. There you will find a step by step tutorial on how to quickly set everything up so you can play.
 
