@@ -75,7 +75,8 @@ Indicates the newest version of the mod that is compatible with a specific versi
 The following values are flags and can be specified in addition to any one of the above:
 
 * **`Included = 0x00010000`**  
-Indicates that the mod file is already included and doesn't need to be downloaded.
+Indicates that the mod file is already included and doesn't need to be downloaded.  
+This flag is only valid in an [[FMPA file|FMP-File-Format#fmpa-format]].
 
 * **`DownloadNewer = 0x00020000`**  
 Only has meaning if `Included` is also specified and the base value is either `NewestVersion` or `FactorioVersion`.  
