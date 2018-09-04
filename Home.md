@@ -16,3 +16,7 @@ If you are new to ModMyFactory I recommend reading the [[Getting Started|Getting
 If you have any further questions you can take a look at the full [[Documentation|Documentation]] of ModMyFactory that explains everything in detail.
 
 Should your questions not have been answered by this wiki you can always ask me directly in the [official forum thread](https://forums.factorio.com/viewtopic.php?f=137&t=33370).
+
+### Technical
+***
+If you are a developer yourself or are for whatever other reason interested in the technical part of MMF you can take a look in [[the Technical section|Technical]].
