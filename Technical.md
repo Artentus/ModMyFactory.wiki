@@ -1,4 +1,4 @@
 In this section you can find detailed information about the technical side of ModMyFactory.
 
-* [[FMP file format|FMP-file-format]]
+* [[FMP File Format|FMP-File-Format]]
 * [[List of JSON Types|List-of-JSON-Types]]
