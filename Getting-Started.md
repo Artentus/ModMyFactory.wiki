@@ -64,7 +64,7 @@ This will copy the entire installation and contained saves, scenarios and mods t
 * Adding Factorio from Steam is even easier. ModMyFactory will automatically search for the Steam version if instructed and add it if possible.  
 When first adding the Steam version ModMyFactory will create a backup of your saves, scenarios and mods in `%appdata%/Factorio-old` before importing all of the files and connecting the installation to ModMyFactory.
 
-AFter you have added Factorio you can give the newly added installation a unique name to better identify it.
+After you have added Factorio you can give the newly added installation a unique name to better identify it.
 
 You can read more about adding Factorio [[here|Add-Factorio]].
 
