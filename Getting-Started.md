@@ -28,7 +28,7 @@ It is important to choose a backup location that is indepandant from all other F
 The latest version of ModMyFactory is available [here](https://github.com/Artentus/ModMyFactory/releases/latest).  
 Make sure to download the ZIP archive containing the binaries, do _not_ download the source code. The archive is always named in the pattern `ModMyFactory_X.Y.Z`.
 
-You can also get older version from [the releases section](https://github.com/Artentus/ModMyFactory/releases) but keep in mind that only the latest version is officially supported (prereleases excluded).
+You can also get older versions from [the releases section](https://github.com/Artentus/ModMyFactory/releases) but keep in mind that only the latest version is officially supported (prereleases excluded).
 
 ### 2. Install ModMyFactory
 ***
@@ -60,8 +60,11 @@ To add a fresh Factorio installation either download one directly through ModMyF
 
 If Factorio is already installed on your computer you can use this installation instead.
 * To add an installation that comes from the official website select the bottom most folder that contains the `bin` and `data` folders.  
-Keep in mind that adding an existing installation to ModMyFactory will move all its files. Therefore it is recommended to uninstall it afterwards through the control panel to clean up any leftovers.
-* To add a Steam installation select the `<SteamLibrary>\steamapps\common\Factorio` folder (where `<SteamLibrary>` is the path to your Steam library, usually `C:\Program Files\Steam`).
+This will copy the entire installation and contained saves, scenarios and mods to the managed directories specified in [[the settings|The-Settings#factorio-location]]. The installation will not be touched and can still be used, however changes made there are independant from the imported managed installation.
+* Adding Factorio from Steam is even easier. ModMyFactory will automatically search for the Steam version if instructed and add it if possible.  
+When first adding the Steam version ModMyFactory will create a backup of your saves, scenarios and mods in `%appdata%/Factorio-old` before importing all of the files and connecting the installation to ModMyFactory.
+
+AFter you have added Factorio you can give the newly added installation a unique name to better identify it.
 
 You can read more about adding Factorio [[here|Add-Factorio]].
 
@@ -78,7 +81,7 @@ You can read more about adding mods [[here|Add-Mods]].
 ### 6. Create Modpacks
 ***
 
-To create a new empty modpack click the ![](https://i.imgur.com/b1EM2Yt.png) icon in the toolbar, select `File -> New modpack` in the menu or press `Ctrl+N`.  
+To create a new empty modpack click the ![](https://i.imgur.com/b1EM2Yt.png) icon in the toolbar, select `File -> New modpack` in the menu, press `Ctrl+N` or simply drag some mods into an empty area on the right side.  
 You can add mods _and_ other modpacks to a modpack by using drag and drop. When activating/deactivating a modpack all mods and modpacks contained in it will also be activated/deactivated.
 
 You can read more about creating modpacks [[here|Create-Modpacks]].  
@@ -88,7 +91,7 @@ You can also [[import modpacks|Share-Modpacks#import-modpacks]].
 ***
 
 You may create links for all diffecent modpacks you use to directly start the game with them enabled.  
-To create a link click the ![](https://i.imgur.com/z9NNBh9.png) icon in the toolbar, select `File -> Create link` from the menu or press `Ctrl+L`. On the following dialog select the version of Factorio you want to start and optionally a modpack you want to start it with, then click `Create`.
+To create a link click the ![](https://i.imgur.com/z9NNBh9.png) icon in the toolbar, select `File -> Create link` from the menu or press `Ctrl+L`. On the following dialog select the version of Factorio you want to start and optionally a modpack and a savegame you want to start it with, then click `Create`.
 
 You can read more about creating links [[here|Create-Links]].
 
