@@ -43,8 +43,7 @@ or `VERSION` is either a valid two or three part version number (e.g. `0.16`, `0
 
 and `SAVE` is the file name of a savegame (optional).
 
-### Remarks on updating Factorio
+### Remarks on renaming Factorio
 ***
 
-When you update Factorio this will break all links referring directly to that version. To repair those links you can recreate them or follow the instructions of the paragraph above.  
-If you want to avoid this either use the special `Latest` version or the Steam version, which are not affected by this, or do not check the `Use exact version` option (in this case, the link will only break if the main version of Factorio changes but not with minor updates).
+When you rename a Factorio installation in the Version Manager you will break all links referring to that version.
