@@ -14,9 +14,9 @@ Using links switching between different mod configurations becomes a zero-effort
 ModMyFactory will auto-generate links for you.  
 To create a link from within ModMyFactory click the ![](https://i.imgur.com/z9NNBh9.png) icon in the toolbar, select `File -> Create link` from the menu or press `Ctrl+L`.
 
-![](https://i.imgur.com/7oc7JkV.png)
+![](https://i.imgur.com/Mq9QLGS.png)
 
-In the dialog that will show up select the version of Factorio you want the link to start with the combobox at the top. Selecting the special entry `Latest installed version` will always start the latest version installed at the time of execution (this works with the steam version). Enabling the `Use exact version` option will take all three parts of the version into consideration instead of only the first two. Only check this if you have multiple different subversions of the same main version installed as it may cause problems when updating (see [remarks](#remarks-on-updating-factorio)).  
+In the dialog that will show up select the version of Factorio you want the link to start with the combobox at the top. Selecting the special entry `Latest installed version` will always start the latest version installed at the time of execution (this works with the steam version).
 
 Then, optionally, select a modpack you want Factorio to be started with. Note that you can only select one modpack, should you want to enable multiple modpacks put them inside another modpack and start this one instead.  
 It is also possible to directly load into a specific savegame and to start the game with custom arguments.
