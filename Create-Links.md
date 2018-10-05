@@ -24,7 +24,7 @@ It is also possible to directly load into a specific savegame and to start the g
 ### Create Links manually
 ***
 
-You can also create links manually if you wish. You can also use this information to edit existing link.
+You can also create links manually if you wish. You can also use this information to edit existing links.
 
 Start off by creating a link that points to `ModMyFactory.exe`. It is important to point it to ModMyFactory, do not point it to Factorio.  
 To this link, add these command line parameters
