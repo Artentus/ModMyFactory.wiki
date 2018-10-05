@@ -37,7 +37,7 @@ where you can either specify `--factorio-name` or `--factorio-version` but not b
 
 `NAME` is the name of a Factorio installation or the string `Latest` to start the installation with the biggest version number,
 
-or `VERSION` is either a valid two or three part version number (e.g. `0.16`, `0.14.21`),  
+or `VERSION` is either a valid two or three part version number (e.g. `0.16`, `0.14.21`).  
 
 `MODPACKNAME` is the name of an existing modpack (optional)  
 
