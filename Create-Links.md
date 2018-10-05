@@ -28,13 +28,18 @@ You can also create links manually if you wish. You can also use this informatio
 
 Start off by creating a link that points to `ModMyFactory.exe`. It is important to point it to ModMyFactory, do not point it to Factorio.  
 To this link, add these command line parameters
+* `--factorio-name="NAME"`
 * `--factorio-version="VERSION"`
-* `--modpack="NAME"`
+* `--modpack="MODPACKNAME"`
 * `--savegame="SAVE"`
 
-where `VERSION` is either a valid two or three part version number (e.g. `0.16`, `0.14.21`), the string `latest` to start the latest available version or the string `steam` to start the Steam version,  
+where you can either specify `--factorio-name` or `--factorio-version` but not both.
 
-`NAME` is the name of an existing modpack (optional)  
+`NAME` is the name of a Factorio installation or the string `Latest` to start the installation with the biggest version number,
+
+or `VERSION` is either a valid two or three part version number (e.g. `0.16`, `0.14.21`),  
+
+`MODPACKNAME` is the name of an existing modpack (optional)  
 
 and `SAVE` is the file name of a savegame (optional).
 
