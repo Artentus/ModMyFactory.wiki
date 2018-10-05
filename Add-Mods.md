@@ -6,7 +6,7 @@
 ***
 
 ModMyFactory offers three different options to add mods.  
-To access them you can click the ![](https://i.imgur.com/7dAss03.png) icon in the toolbar or select `File -> Add mods` in the menu.
+To access them you can click the ![](https://i.imgur.com/7dAss03.png) icon in the toolbar or select `File -> Add mods` in the menu. For ZIP files and extracted mod folders drag and drop is also supported.
 
 ### Download mods
 ***
@@ -16,7 +16,7 @@ You can browse the official mod portal from within ModMyFactory. If you don't ha
 ![](https://i.imgur.com/Rf2iZsS.png)
 
 To download a mod you first have to select the specific release you want to download in the list to the right, then click the `Download` button.  
-Note that if you already have a release of a mod installed it will be marked with a green checkmark. Also, all other releases (if your [[manager mode|The-Settings#manager-mode]] is set to `Per Factorio version` only the ones that target the same version of Factorio) of that mod will be greyed out. Use the `Update` button or the [[Update-Feature|Update-Mods]] to update it to the newest available realease.
+Note that if you already have a release of a mod installed it will be marked with a green checkmark. Also, all other releases (if your [[manager mode|The-Settings#manager-mode]] is set to `Per Factorio version` only the ones that target the same version of Factorio) of that mod will be greyed out.
 
 ### Add mods from files
 ***
