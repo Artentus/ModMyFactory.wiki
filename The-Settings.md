@@ -40,10 +40,23 @@ Pre-releases may be less stable but contain upcoming new features.
 ### Mod Updates
 ***
 ![](https://i.imgur.com/TOvTuiE.png)  
+ModMyFactory allows you to precisely specify its behaviour when updating mods.
+* **Always keep mod updates zipped**  
+With this enabled ModMyFactory will always keep updated mods inside their ZIP archive.  
+Otherwise updates for mods that are extracted will also automatically be extracted (updates for mods in archives will still be kept as archives).
+* **Keep old mod versions when updating**  
+Normally ModMyFactory will delete the old version of an updated mod. This setting prevents this behaviour and keeps the old version present inside the mod directory.  
+If this setting is disabled you have the option to enable this behaviour for special cases only. Enabling it has the same effect as enabling all the special cases.
 
 ### Mod Dependencies
 ***
 ![](https://i.imgur.com/mL6ie4M.png)  
+You can control how ModMyFactory handles mod dependencies.
+* **When activating a mod also activate its dependencies**  
+If this setting is enabled ModMyFactory will automatically activate a mods required dependencies when activating the mod. This also affects activating the mod through a modpack or when starting the game using a [[link|Create-Links]].
+* **Also activate optional dependencies**  
+This option is only available if the previous option is enabled.  
+When enabled, ModMyFactory will also automatically enable all installed optional dependencies of an activated mod. Missing optional dependencies will _not_ cause an error.
 
 ### Login Credentials
 ***
