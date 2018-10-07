@@ -3,6 +3,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Login Credentials](#login-credentials)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Factorio Location](#factorio-location)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Mod Location](#mod-location)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Savegame Location](#savegame-location)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Scenario Location](#scenario-location)  
 
 ***
 
@@ -59,3 +61,29 @@ ModMyFactory will store mods in a folder named `mods` next to its executable.
 * **Select**  
 ModMyFactory will store mods in a folder chosen by the user.  
 Do _not_ point this folder to an existing mod folder of Factorio. It is recommended to point this to a new empty folder.
+
+### Savegame Location
+***
+![](https://i.imgur.com/xHu0AVJ.png)  
+The savegame location determines where ModMyFactory will place your saves.  
+Currently there are three different options to choose from:
+* **AppData**  
+ModMyFactory will store savegames in `%AppData%\ModMyFactory\saves`.
+* **Application directory**  
+ModMyFactory will store savegames in a folder named `saves` next to its executable.  
+* **Select**  
+ModMyFactory will store savegames in a folder chosen by the user.  
+Do _not_ point this folder to an existing saves folder of Factorio. It is recommended to point this to a new empty folder.
+
+### Scenario Location
+***
+![](https://i.imgur.com/8r60xpg.png)  
+The mod location determines where ModMyFactory will place your scenarios.  
+Currently there are three different options to choose from:
+* **AppData**  
+ModMyFactory will store scenarios in `%AppData%\ModMyFactory\scenarios`.
+* **Application directory**  
+ModMyFactory will store scenarios in a folder named `scenarios` next to its executable.  
+* **Select**  
+ModMyFactory will store scenarios in a folder chosen by the user.  
+Do _not_ point this folder to an existing scenario folder of Factorio. It is recommended to point this to a new empty folder.
