@@ -39,9 +39,11 @@ Pre-releases may be less stable but contain upcoming new features.
 
 ### Mod Updates
 ***
+![](https://i.imgur.com/TOvTuiE.png)  
 
 ### Mod Dependencies
 ***
+![](https://i.imgur.com/mL6ie4M.png)  
 
 ### Login Credentials
 ***
