@@ -3,6 +3,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Install Factorio from archive](#install-factorio-from-archive)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Use an existing installation of Factorio](#use-an-existing-installation-of-factorio)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Use the Steam version of Factorio](#use-the-steam-version-of-factorio)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Rename Factorio installations](#rename-factorio-installations)  
 
 ***
 
@@ -36,3 +37,10 @@ During the process ModMyFactory will automatically copy any mods, savegames (exc
 ModMyFactory also supports the Steam version of Factorio. It can be loaded automatically, however you still need to instruct ModMyFactory to search for it first. To do this click the `Select Steam version` button on the right. If you have Factorio installed through Steam it will then automatically be added and all mods, savegames and scenarios will be imported also.
 
 Note that to be able to manage the Steam version of Factorio, ModMyFactory needs to overwrite some files in `%appdata%\Factorio`. When adding the Steam version a backup of these files will be created automatically at `%appdata%\Factorio-old`. Should you wish to remove the Steam version from ModMyFactory you can use this backup to restore your data.
+
+### Rename Factorio installations
+
+Each of your Factorio installations (except the Steam version) can be given a unique name to better identify it.  
+After adding a new installation you will automatically enter rename mode. You can also rename an installation at any time by clicking ![](https://i.imgur.com/8d3O6Ow.png) next to its name.  
+
+Note that renaming a Factorio installation will break all [[links|Create-Links]] that are referencing it.
