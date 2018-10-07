@@ -39,6 +39,7 @@ ModMyFactory also supports the Steam version of Factorio. It can be loaded autom
 Note that to be able to manage the Steam version of Factorio, ModMyFactory needs to overwrite some files in `%appdata%\Factorio`. When adding the Steam version a backup of these files will be created automatically at `%appdata%\Factorio-old`. Should you wish to remove the Steam version from ModMyFactory you can use this backup to restore your data.
 
 ### Rename Factorio installations
+***
 
 Each of your Factorio installations (except the Steam version) can be given a unique name to better identify it.  
 After adding a new installation you will automatically enter rename mode. You can also rename an installation at any time by clicking ![](https://i.imgur.com/8d3O6Ow.png) next to its name.  
