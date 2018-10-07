@@ -21,11 +21,11 @@ Note that if you already have a release of a mod installed it will be marked wit
 ### Add mods from files
 ***
 
-If you do not want to log in through ModMyFactory you can also [download mods manually](https://mods.factorio.com/) and supply the app with the downloaded ZIP files.
+If you do not want to log in through ModMyFactory you can also [download mods manually](https://mods.factorio.com/) and supply the app with the downloaded ZIP files. This also works with drag and drop.
 
 ### Add mod from folder
 ***
 
-ModMyFactory also supports extracted mods. Be sure to select the bottom most folder that contains the mods `info.json` file when selecting an extracted mod.
+ModMyFactory also supports extracted mods. Be sure to select the bottom most folder that contains the mods `info.json` file when selecting an extracted mod. This also works with drag and drop.
 
-Due to technical limitations you can only select extracted mods one at a time.
+Due to technical limitations you can only select extracted mods one at a time when using the file browser. Drag and drop supports multiple folders at once.
