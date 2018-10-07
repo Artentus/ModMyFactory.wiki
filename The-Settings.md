@@ -29,7 +29,7 @@ If you are only ever playing the latest version of Factorio, this mode is best s
 
 ### Update
 ***
-![](https://i.imgur.com/y94znlY.png)
+![](https://i.imgur.com/y94znlY.png)  
 The settings in this section control when and how ModMyFactory will search for updates.
 * **Search for updates on startup**  
 If this is enabled ModMyFactory will silently search for updates when started.
