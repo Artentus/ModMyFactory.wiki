@@ -7,6 +7,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[Add Factorio|Add-Factorio]]  
 &nbsp;&nbsp;&nbsp;&nbsp;[[Add Mods|Add-Mods]]  
 &nbsp;&nbsp;&nbsp;&nbsp;[[Update Mods|Update-Mods]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Mod Dependencies|Mod-Dependencies]]  
 &nbsp;&nbsp;&nbsp;&nbsp;[[Create Modpacks|Create-Modpacks]]  
 &nbsp;&nbsp;&nbsp;&nbsp;[[Share Modpacks|Share-Modpacks]]  
 &nbsp;&nbsp;&nbsp;&nbsp;[[Create Links|Create-Links]]  
