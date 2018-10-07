@@ -22,6 +22,18 @@ In this mode ModMyFactory will only create one mod list. This list is used for a
 This means you can only have one version of the same mod installed at the same time. When [[updating the mods|Update-Mods]] ModMyFactory will always update to the latest version available (depending on whether you are using the latest version of Factorio this might make the mods incompatible).  
 If you are only ever playing the latest version of Factorio, this mode is best suited for you.
 
+### Login Credentials
+***
+![](http://i.imgur.com/XXRRnrN.png)  
+ModMyFactory can store your login credentials so you don't have to reenter them every time.  
+To store them you have to check `Remember my login credentials`, enter your credentials and press `OK`. Alternatively you can also do this when ModMyFactory asks you to enter your credentials.  
+If you uncheck this option and already have credentials stored, ModMyFactory will delete them from your hard drive.
+
+Note that if you have credentials stored and reenter the settings window, your password will not be shown. This is because of security reasons.  
+You _don't_ have to reenter your password on exit, just leave the box empty.
+
+ModMyFactory uses the [Windows Data Protection API](https://msdn.microsoft.com/en-us/library/ms995355.aspx) to securely store your credentials on hard drive. By design this encryption can never be 100% secure, so don't give out your Windows login and keep your computer clean of maleware.
+
 ### Factorio Location
 ***
 ![](http://i.imgur.com/Pu2q9yu.png)  
@@ -47,15 +59,3 @@ ModMyFactory will store mods in a folder named `mods` next to its executable.
 * **Select**  
 ModMyFactory will store mods in a folder chosen by the user.  
 Do _not_ point this folder to an existing mod folder of Factorio. It is recommended to point this to a new empty folder.
-
-### Login Credentials
-***
-![](http://i.imgur.com/XXRRnrN.png)  
-ModMyFactory can store your login credentials so you don't have to reenter them every time.  
-To store them you have to check `Remember my login credentials`, enter your credentials and press `OK`. Alternatively you can also do this when ModMyFactory asks you to enter your credentials.  
-If you uncheck this option and already have credentials stored, ModMyFactory will delete them from your hard drive.
-
-Note that if you have credentials stored and reenter the settings window, your password will not be shown. This is because of security reasons.  
-You _don't_ have to reenter your password on exit, just leave the box empty.
-
-ModMyFactory uses the [Windows Data Protection API](https://msdn.microsoft.com/en-us/library/ms995355.aspx) to securely store your credentials on hard drive. By design this encryption can never be 100% secure, so don't give out your Windows login and keep your computer clean of maleware.
