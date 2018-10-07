@@ -1,4 +1,4 @@
-**Mod Dependencies**
+**Mod Dependencies**  
 &nbsp;&nbsp;&nbsp;&nbsp;[View Dependencies](#view-dependencies)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Download Dependencies](#download-dependencies)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Missing Dependencies Indicators](#missing-dependencies-indicators)  
