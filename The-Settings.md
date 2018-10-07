@@ -96,7 +96,7 @@ Do _not_ point this folder to an existing saves folder of Factorio. It is recomm
 ### Scenario Location
 ***
 ![](https://i.imgur.com/8r60xpg.png)  
-The mod location determines where ModMyFactory will place your scenarios.  
+The scenario location determines where ModMyFactory will place your scenarios.  
 Currently there are three different options to choose from:
 * **AppData**  
 ModMyFactory will store scenarios in `%AppData%\ModMyFactory\scenarios`.
