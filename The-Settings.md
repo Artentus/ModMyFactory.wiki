@@ -1,5 +1,8 @@
 **The Settings**  
 &nbsp;&nbsp;&nbsp;&nbsp;[Manager Mode](#manager-mode)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Update](#update)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Mod Updates](#mod-updates)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Mod Dependencies](#mod-dependencies)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Login Credentials](#login-credentials)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Factorio Location](#factorio-location)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Mod Location](#mod-location)  
@@ -23,6 +26,21 @@ If you want to have multiple versions of Factorio installed concurrently or you 
 In this mode ModMyFactory will only create one mod list. This list is used for all installed versions of Factorio.  
 This means you can only have one version of the same mod installed at the same time. When [[updating the mods|Update-Mods]] ModMyFactory will always update to the latest version available (depending on whether you are using the latest version of Factorio this might make the mods incompatible).  
 If you are only ever playing the latest version of Factorio, this mode is best suited for you.
+
+### Update
+***
+The settings in this section control when and how ModMyFactory will search for updates.
+* **Search for updates on startup**  
+If this is enabled ModMyFactory will silently search for updates when started.
+* **Include prereleases when searching for updates**  
+Indicates whether ModMyFactory will also search for updates that are marked as pre-release.  
+Pre-releases may be less stable but contain upcoming new features.
+
+### Mod Updates
+***
+
+### Mod Dependencies
+***
 
 ### Login Credentials
 ***
