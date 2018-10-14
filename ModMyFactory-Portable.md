@@ -8,7 +8,7 @@ ModMyFactory Portable is a portable version of ModMyFactory, meaning it can be p
 
 ### Changes compared to normal version
 ***
-Compared to the normal version of ModMyFactory, the portable version retains all core functionality.
+Compared to the normal version of ModMyFactory, the portable version retains all core functionality.  
 All files usually stored in `%appdata%\ModMyFactory` are stored in the installation folder of the portable version instead. Also all location settings have been removed and also default to the installation folder.
 
 ### Things to be aware of
