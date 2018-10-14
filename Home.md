@@ -11,7 +11,8 @@ Using ModMyFactory you can easily manage different versions of the game, includi
 
 ### How to use
 ***
-If you are new to ModMyFactory I recommend reading the [[Getting Started|Getting-Started]] section. There you will find a step by step tutorial on how to quickly set everything up so you can play.
+If you are new to ModMyFactory I recommend reading the [[Getting Started|Getting-Started]] section. There you will find a step by step tutorial on how to quickly set everything up so you can play.  
+If you plan on using the portable version of ModMyFactory please also read [[the remarks|ModMyFactory-Portable]] regarding this version.
 
 If you have any further questions you can take a look at the full [[Documentation|Documentation]] of ModMyFactory that explains everything in detail.
 
