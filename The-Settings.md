@@ -68,6 +68,8 @@ If you uncheck this option and already have credentials stored, ModMyFactory wil
 Note that if you have credentials stored and reenter the settings window, your password will not be shown. This is because of security reasons.  
 You _don't_ have to reenter your password on exit, just leave the box empty.
 
+ModMyFactory expects the same credentials used at [https://factorio.com/login](https://factorio.com/login). Using forum credentials or any other ones will not work and result in a failed login.
+
 ModMyFactory uses the [Windows Data Protection API](https://msdn.microsoft.com/en-us/library/ms995355.aspx) to securely store your credentials on hard drive. By design this encryption can never be 100% secure, so don't give out your Windows login and keep your computer clean of maleware.
 
 ### Factorio Location
