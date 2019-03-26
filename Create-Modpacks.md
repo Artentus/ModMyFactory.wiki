@@ -38,3 +38,8 @@ Mods and modpacks can be distinguished among the subitems by their icons. Mods a
 
 ### Locking a Modpack
 ***
+
+A modpack can be locked by clicking on the ![](https://i.imgur.com/XYtiled.png) icon. Once locked the icon will turn into ![](https://i.imgur.com/yPfYUUw.png) and clicking it again will unlock the modpack.
+
+A locked modpack can not be edited in any way, meaning mods and modpacks can not be added or removed and mods in the pack will never be updated even when [[selecting the mod for replacing|Update-Mods#applying-updates]].  
+Locking is intended as a security measure to keep your mod configurations from getting messed up by updates or on accident.
