@@ -1,6 +1,7 @@
 **Create Modpacks**  
 &nbsp;&nbsp;&nbsp;&nbsp;[Create a Modpack](#create-a-modpack)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Populate a Modpacks](#populate-a-modpack)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Locking a Modpack](#locking-a-modpack)  
 
 ***
 
@@ -34,3 +35,6 @@ To see the contents of a modpack you can expand it by clicking ![](https://i.img
 Mods and modpacks can be distinguished among the subitems by their icons. Mods appear with a ![](https://i.imgur.com/R7CwXXc.png) icon while modpacks appear with a ![](https://i.imgur.com/y1ea2w0.png) icon.
 
 ![](https://i.imgur.com/1B0bKcE.png)
+
+### Locking a Modpack
+***
