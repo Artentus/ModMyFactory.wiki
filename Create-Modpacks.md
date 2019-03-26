@@ -34,7 +34,7 @@ Tip: you can select multiple mods/modpacks by holding down the `Control` and `Sh
 To see the contents of a modpack you can expand it by clicking ![](https://i.imgur.com/CnE27VF.png).  
 Mods and modpacks can be distinguished among the subitems by their icons. Mods appear with a ![](https://i.imgur.com/R7CwXXc.png) icon while modpacks appear with a ![](https://i.imgur.com/y1ea2w0.png) icon.
 
-![](https://i.imgur.com/1B0bKcE.png)
+![](https://i.imgur.com/HeZHQlU.png)
 
 ### Locking a Modpack
 ***
