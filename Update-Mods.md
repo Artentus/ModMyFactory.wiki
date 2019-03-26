@@ -14,7 +14,7 @@ To search for available updates click the ![](https://i.imgur.com/k17qpR6.png) i
 ### Applying Updates
 ***
 
-![](https://i.imgur.com/teaTZ0x.png)
+![](https://i.imgur.com/Rp6tkIa.png)
 
 You will be presented with a list containing all mods that can be updated. You can hover over a mod with your mouse to see your currently installed version and the newest available version ModMyFactory will update it too.  
 In case you should wish to not update a specific mod just uncheck its corresponding checkbox.
