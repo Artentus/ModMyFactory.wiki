@@ -13,7 +13,7 @@ To access them you can click the ![](https://i.imgur.com/7dAss03.png) icon in th
 
 You can browse the official mod portal from within ModMyFactory. If you don't have your [[login credentials stored|The-Settings#login-credentials]] you will be asked to log in with your Factorio account. Note that it may take a while to load the mod list when first selecting this option.
 
-![](https://i.imgur.com/Rf2iZsS.png)
+![](https://i.imgur.com/3XE5lK9.png)
 
 To download a mod you first have to select the specific release you want to download in the list to the right, then click the `Download` button.  
 If you already have a release of a mod installed it will be marked with a green checkmark.
