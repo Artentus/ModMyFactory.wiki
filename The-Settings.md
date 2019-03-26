@@ -39,7 +39,7 @@ This setting prevents this behaviour and keeps the old version in all cases.
 If this setting is enabled ModMyFactory will automatically activate a mods required dependencies when activating the mod. This also affects activating the mod through a modpack or when starting the game using a [[link|Create-Links]].
 * **Also activate optional dependencies**  
 This option is only available if the previous option is enabled.  
-When enabled, ModMyFactory will also automatically enable all installed optional dependencies of an activated mod. Missing optional dependencies will _not_ cause an error.  
+When enabled, ModMyFactory will also automatically enable all installed optional dependencies of an activated mod. Hidden dependencies are not enabled. Missing optional dependencies will _not_ cause an error.  
 * **Activate newly installed mods**  
 This option controls if newly installed mods are automatically enabled or not. This affects mods installed from a local file/folder, mods downloaded from the mod portal and updates of mods.
 
