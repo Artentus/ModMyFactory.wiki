@@ -1,7 +1,6 @@
 **Update Mods**  
 &nbsp;&nbsp;&nbsp;&nbsp;[Searching for Updates](#searching-for-updates)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Applying Updates](#applying-updates)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Manager Mode](#manager-mode)  
 
 ***
 
@@ -16,11 +15,7 @@ To search for available updates click the ![](https://i.imgur.com/k17qpR6.png) i
 
 ![](https://i.imgur.com/Rp6tkIa.png)
 
-You will be presented with a list containing all mods that can be updated. You can hover over a mod with your mouse to see your currently installed version and the newest available version ModMyFactory will update it too.  
-In case you should wish to not update a specific mod just uncheck its corresponding checkbox.
+You will be presented with a list containing all mods that you can update to. Use the check marks to select which mod updates you would like to download.
 
-### Manager Mode
-***
-How ModMyFactory searches for updates depends on the [[manager mode|The-Settings#manager-mode]].  
-With the manager mode set to `Per Factorio version` a mod will only be updated to the newest available version targeting the same version of Factorio.  
-With the manager mode set to `Global` a mod will always be updated to the newest available version regardless of the version of Factorio it targets.
+A mod may have a sublist containing all currently installed older versions of that mod that can be replaced with the new one. Mods inside [[locked modpacks|Create-Modpacks#locking-a-modpack]] will not be replaced even when selected.  
+Replacing is not possible between mod versions that target different versions of Factorio.
