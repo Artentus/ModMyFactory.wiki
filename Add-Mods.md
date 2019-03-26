@@ -16,7 +16,7 @@ You can browse the official mod portal from within ModMyFactory. If you don't ha
 ![](https://i.imgur.com/Rf2iZsS.png)
 
 To download a mod you first have to select the specific release you want to download in the list to the right, then click the `Download` button.  
-Note that if you already have a release of a mod installed it will be marked with a green checkmark. Also, all other releases (if your [[manager mode|The-Settings#manager-mode]] is set to `Per Factorio version` only the ones that target the same version of Factorio) of that mod will be greyed out.
+If you already have a release of a mod installed it will be marked with a green checkmark.
 
 ### Add mods from files
 ***
