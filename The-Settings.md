@@ -1,7 +1,6 @@
 **The Settings**  
 &nbsp;&nbsp;&nbsp;&nbsp;[Update](#update)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Mod Updates](#mod-updates)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Mod Dependencies](#mod-dependencies)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Mods](#mods)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Login Credentials](#login-credentials)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Factorio Location](#factorio-location)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Mod Location](#mod-location)  
@@ -23,26 +22,26 @@ If this is enabled ModMyFactory will silently search for updates when started.
 Indicates whether ModMyFactory will also search for updates that are marked as pre-release.  
 Pre-releases may be less stable but contain upcoming new features.
 
-### Mod Updates
+### Mods
 ***
-![](https://i.imgur.com/TOvTuiE.png)  
-ModMyFactory allows you to precisely specify its behaviour when updating mods.
+![](https://i.imgur.com/vqJDuTS.png)  
+ModMyFactory allows you to adjust how it will handle mods.  
+* **Automatically mark mods for hard updates**  
+When enabled ModMyFactory will auto-select mods to be replaced [[when updating|Update-Mods#applying-updates]].  
+Mods can still be deselected manually.  
 * **Always keep mod updates zipped**  
 With this enabled ModMyFactory will always keep updated mods inside their ZIP archive.  
-Otherwise updates for mods that are extracted will also automatically be extracted (updates for mods in archives will still be kept as archives).
+Otherwise updates for mods that are extracted will also automatically be extracted (updates for mods in archives will still be kept as archives).  
 * **Keep old mod versions when updating**  
-Normally ModMyFactory will delete the old version of an updated mod. This setting prevents this behaviour and keeps the old version present inside the mod directory.  
-If this setting is disabled you have the option to enable this behaviour for special cases only. Enabling it has the same effect as enabling all the special cases.
-
-### Mod Dependencies
-***
-![](https://i.imgur.com/mL6ie4M.png)  
-You can control how ModMyFactory handles mod dependencies.
+Normally ModMyFactory will delete the old version of an updated mod, if and only if it is no longer referenced by any modpack (see [[Locking a Modpack|Create-Modpacks#locking-a-modpack]]).  
+This setting prevents this behaviour and keeps the old version in all cases.  
 * **When activating a mod also activate its dependencies**  
 If this setting is enabled ModMyFactory will automatically activate a mods required dependencies when activating the mod. This also affects activating the mod through a modpack or when starting the game using a [[link|Create-Links]].
 * **Also activate optional dependencies**  
 This option is only available if the previous option is enabled.  
-When enabled, ModMyFactory will also automatically enable all installed optional dependencies of an activated mod. Missing optional dependencies will _not_ cause an error.
+When enabled, ModMyFactory will also automatically enable all installed optional dependencies of an activated mod. Missing optional dependencies will _not_ cause an error.  
+* **Activate newly installed mods**  
+This option controls if newly installed mods are automatically enabled or not. This affects mods installed from a local file/folder, mods downloaded from the mod portal and updates of mods.
 
 ### Login Credentials
 ***
